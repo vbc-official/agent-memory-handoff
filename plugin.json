@@ -1,0 +1,21 @@
+{
+  "name": "agent-memory-handoff",
+  "version": "1.0.0",
+  "description": "Save 75-90% session-resume & subagent-delegation tokens via Delta Checkpoints and SHA-256 drift detection. | Tiết kiệm 75-90% token bàn giao phiên và subagent nhờ Delta Checkpoint.",
+  "author": "VBC",
+  "license": "MIT",
+  "repository": "https://github.com/vbc-official/agent-memory-handoff",
+  "homepage": "https://github.com/vbc-official/agent-memory-handoff",
+  "keywords": [
+    "agent-memory",
+    "context-handoff",
+    "delta-checkpoint",
+    "sha256-drift-detection",
+    "subagent-delegation",
+    "token-optimization",
+    "bilingual-en-vi"
+  ],
+  "skills": [
+    "skills/agent-memory-handoff/SKILL.md"
+  ]
+}
